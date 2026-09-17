@@ -16,6 +16,8 @@ no network** once the models are cached: retrieval, generation, all of it.
 
 ---
 
+This is just an protype.
+
 ## What it does
 
 | Capability | How |
